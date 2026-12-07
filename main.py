@@ -1,6 +1,6 @@
 """Chaos Forecast v2 entry: write one 137-character forecast line to entry.txt.
 
-Stdlib only. Deterministic: the same bytes on every run, from any cwd.
+Stdlib only; deterministic — the same bytes on every run, from any cwd.
 """
 
 import os
