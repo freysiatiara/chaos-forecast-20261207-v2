@@ -15,6 +15,8 @@ ENTRY = (
 def _check_entry_length(text):
     """Forecast lines must fit the 140-character cap; fail loudly otherwise."""
     limit = 140
+    if len(text) < 1:
+        raise ValueError("entry is empty, need at least 1 char")
     if len(text) > limit:
         raise ValueError("entry is %d chars, over the %d cap" % (len(text), limit))
     return len(text)
